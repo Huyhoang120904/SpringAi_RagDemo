@@ -1,0 +1,40 @@
+application:
+  name: spring-ai-flight
+
+server:
+  port: 8090
+spring:
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      embedding:
+        options:
+          model: text-embedding-ada-002
+    vectorstore:
+      qdrant:
+        host: 192.168.100.191
+        port: 6334
+        collection-name: vector_store
+        initialize-schema: true
+  anthropic:
+    api-key: ${ANTHROPIC_API_KEY}
+
+
+
+
+  datasource:
+    url: jdbc:mariadb://localhost:3307/springaidemo
+    username: root
+    password: 123
+    driver-class-name: org.mariadb.jdbc.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MariaDBDialect
+
+

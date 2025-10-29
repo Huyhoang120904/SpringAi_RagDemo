@@ -1,0 +1,102 @@
+### ===== Spring Boot / Java =====
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Logs and temp files
+*.log
+logs/
+*.out
+*.tmp
+*.swp
+*.swo
+
+# IntelliJ / Eclipse / VSCode
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.vscode/
+*.factorypath
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Local environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+### ===== Vite / Node.js =====
+# Node modules and build
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Vite cache
+.vite/
+vite.config.ts.timestamp-*
+vite.config.js.timestamp-*
+
+# Yarn / npm / pnpm logs
+yarn-error.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Lock files (optional if you want consistent builds)
+# comment out if you prefer to track them
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+### ===== Frontend tools =====
+# TypeScript cache
+*.tsbuildinfo
+
+# ESLint / Prettier cache
+.eslintcache
+.prettiercache
+
+### ===== Others =====
+# JetBrains / Eclipse metadata
+out/
+bin/
+
+# Backup files
+*.bak
+*.orig
+*.rej
+
+# Local dev database or file storage
+*.db
+*.sqlite
+*.mv.db
+*.h2.db
+data/
+
+# Spring Boot runtime jar (if you build fat jar locally)
+*.jar
+*.war
+
+### ===== Custom workspace folders =====
+# Example: if you have frontend in "FE" and backend in "BE"
+FE/node_modules/
+FE/dist/
+BE/target/
